@@ -1,0 +1,6 @@
+{
+  "name": "Pankaj Jewellers",
+  "description": "Live gold and silver rates from Pankaj Jewellers, Dibiyapur, featuring a live gold/silver jewelry calculator, interactive trends, custom making charge and GST estimators, and an AI-powered precious metal investment helper.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
